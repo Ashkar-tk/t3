@@ -1,0 +1,22 @@
+.navbar{
+background-color:rgb(92, 86, 27);
+margin-left:0px;
+}
+.navbar .nav-links{
+list-style-type:none;
+padding: 5px;
+}
+ul li{
+display:inline;
+}
+.navbar .icons {
+/* margin-right:1430px; */
+display: flex;
+margin-top: 40px;
+gap: 20px;
+}
+
+.container1 img{
+    width: 500px;
+    height: 300px;
+}
